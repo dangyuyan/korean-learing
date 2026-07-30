@@ -1,0 +1,81 @@
+README.md
+  s_fa3952fd625124::t_609b4edc5604c2 1-37
+backend/.env.example
+  s_fa3952fd625124::t_2163300fd76e22 1-5
+backend/Dockerfile
+  s_fa3952fd625124::t_13892cfd735890 1-6
+backend/alembic.ini
+  s_fa3952fd625124::t_90c078db599a30 1-3
+backend/app/config.py
+  s_fa3952fd625124::t_844335b597bfa6 1-19
+backend/app/database.py
+  s_fa3952fd625124::t_499a672fe6c421 1-18
+backend/app/main.py
+  s_fa3952fd625124::t_7ae17233d3b44c 1-16
+backend/app/models.py
+  s_fa3952fd625124::t_aeea364d468eb8 1-15
+backend/app/routers/analysis.py
+  s_fa3952fd625124::t_b23393709efcaa 1-6
+backend/app/routers/words.py
+  s_fa3952fd625124::t_2d4429909b1488 1-20
+backend/app/schemas.py
+  s_fa3952fd625124::t_6cc46b93fb9e31 1-15
+backend/app/services/analyzer.py
+  s_fa3952fd625124::t_b36d6f5222dd8a 1-25
+backend/migrations/env.py
+  s_fa3952fd625124::t_2d3132e9171fce 1-18
+backend/migrations/versions/0001_initial.py
+  s_fa3952fd625124::t_7b2238fe65dc27 1-11
+backend/requirements.txt
+  s_fa3952fd625124::t_a988076338f64e 1-6
+docs/analysis-contract.md
+  s_fa3952fd625124::t_17ffe3d6a2d68f 1-14
+docs/development.md
+  s_fa3952fd625124::t_e53bfc43e74006 1-17
+infra/docker-compose.yml
+  s_fa3952fd625124::t_cbd203a33c8bee 1-11
+mobile/lib/main.dart
+  s_fa3952fd625124::t_3b01e314d69fcf 1-44
+mobile/pubspec.yaml
+  s_fa3952fd625124::t_b04d64e6329bea 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "18bb9ebf715a1169ceac1717257d2ae772d5993d",
+  "prompts": {},
+  "sessions": {
+    "s_fa3952fd625124": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb0e7-756b-7633-8fe7-ae3b23f296e2",
+        "model": "unknown"
+      },
+      "human_author": "dangyuyan <dangyuyan@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {
+    "s_3f2ed8de75b640": {
+      "tool": "trae",
+      "conversation_id": "6a6abcd8860d7362b2161fae",
+      "session_id": "6a6abcd8860d7362b2161fae",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_3f2ed8de75b640::t_8a7b101af622f2": {
+      "tool": "trae",
+      "conversation_id": "6a6abcd8860d7362b2161fae",
+      "session_id": "6a6abcd8860d7362b2161fae",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_3f2ed8de75b640::t_e583b746d7902c": {
+      "tool": "trae",
+      "conversation_id": "6a6abcd8860d7362b2161fae",
+      "session_id": "6a6abcd8860d7362b2161fae",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
