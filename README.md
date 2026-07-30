@@ -2,6 +2,8 @@
 
 韩语学习 App 的跨端工程：Flutter 手机端 + FastAPI 后端。核心能力是将韩语句子提交给 Ollama 大模型，获取严格 JSON 格式的语法分析，并将用户选择的词汇保存到个人词书。
 
+词书支持 CSV 粘贴和 PDF 导入。已验证可从 `TOPIK初级词汇目录.pdf` 的表格中提取 1,454 个词条。
+
 ## 目录
 
 ```text
@@ -34,4 +36,14 @@ docs/        API 输出协议与开发说明
 
 Android 模拟器使用 `10.0.2.2`；iOS 模拟器可改为 `http://127.0.0.1:8000/api/v1`；真机应填写局域网或生产 API 地址。
 
-详见 [docs/development.md](docs/development.md) 和 [docs/analysis-contract.md](docs/analysis-contract.md)。
+### Web 端
+
+后端启动后，在另一个终端运行：
+
+```bash
+python3 -m http.server 5173 --directory web
+```
+
+浏览器打开 <http://127.0.0.1:5173>。Web 端支持句子解析、CSV/PDF 词书导入和翻卡复习。
+
+详见 [docs/development.md](docs/development.md)、[docs/analysis-contract.md](docs/analysis-contract.md) 和 [docs/word-book-import.md](docs/word-book-import.md)。

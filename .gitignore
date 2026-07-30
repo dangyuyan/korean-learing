@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+hanmadi.db
+.ollama/
+.ollama-home/
+.env
+.venv/
+.dart_tool/
+.idea/
+build/
+.DS_Store
+tmp/
